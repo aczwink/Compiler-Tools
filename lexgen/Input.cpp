@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2023-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of Compiler-Tools.
  *
@@ -80,7 +80,7 @@ bool Input::ReadEnum()
         }
     }
 
-    NOT_IMPLEMENTED_ERROR; //TODO: implement me
+    NOT_IMPLEMENTED_ERROR; //FIXME: implement me
     return false;
 }
 
@@ -127,7 +127,7 @@ bool Input::ParseInput(SeekableInputStream &refInput)
                     case TOKEN_ARROW:
                         break;
                     case TOKEN_CASE_INSENSITIVE:
-                        NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                        NOT_IMPLEMENTED_ERROR; //FIXME: implement me
                         goto nextLexerRuleToken;
                         break;
                     default:
@@ -157,7 +157,7 @@ bool Input::ParseInput(SeekableInputStream &refInput)
             {
                 EXPECTIDENT;
                 //this->startSymbol = this->lexer.GetTokenValue();
-                NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 
                 EXPECTSEM;
             }
@@ -168,7 +168,7 @@ bool Input::ParseInput(SeekableInputStream &refInput)
                 break;
             case TOKEN_OPPREC:
                 //if(!this->ReadOpPrecedences())
-                NOT_IMPLEMENTED_ERROR; //TODO: implement me
+                NOT_IMPLEMENTED_ERROR; //FIXME: implement me
                 ERROR("Couldn't read operator precedences");
                 break;
             default:
